@@ -11,14 +11,13 @@ import { LessonCarousel } from '@/components/story/LessonCarousel';
 import { LiteYouTube } from '@/components/story/LiteYouTube';
 import { StoryGrid } from '@/components/story/StoryGrid';
 import { buttonClass, ButtonLink } from '@/components/ui/Button';
-import { Chip } from '@/components/ui/Chip';
 import { HouseText } from '@/components/ui/HouseText';
 import { SubscribePill } from '@/components/ui/SubscribePill';
 import { siteConfig } from '@/config/site';
 import { getStoryRepository } from '@/lib/data';
 import { fill, getDictionary, loc } from '@/lib/i18n';
 import { cardLabels, formLabels, pollLabels } from '@/lib/labels';
-import { hasBangla, pickFeatured, primaryVideo, toCardData } from '@/lib/stories';
+import { pickFeatured, primaryVideo, toCardData } from '@/lib/stories';
 import { getChannelVideos } from '@/lib/youtube';
 
 // Re-read the YouTube channel feed at most once an hour (must be a literal; matches CHANNEL_FEED_REVALIDATE).
@@ -32,15 +31,13 @@ export default async function HomePage() {
   const locale = 'en' as const;
   const t = getDictionary(locale);
   const repo = await getStoryRepository();
-  const [stories, categories, channelVideos] = await Promise.all([repo.listStories(), repo.listCategories(), getChannelVideos()]);
+  const [stories, channelVideos] = await Promise.all([repo.listStories(), getChannelVideos()]);
   const longVideos = channelVideos.filter((v) => !v.isShort);
   const shortVideos = channelVideos.filter((v) => v.isShort).slice(0, HOME_SHORTS_LIMIT);
   const heroVideo = longVideos[0];
   const moreVideos = longVideos.slice(1, 1 + HOME_VIDEO_LIMIT);
   const featured = pickFeatured(stories);
   const featuredVideo = featured ? primaryVideo(featured, locale) : null;
-  const shortsCount = stories.filter((s) => s.videos.some((v) => v.format === 'short')).length;
-  const banglaCount = stories.filter(hasBangla).length;
   const subscribeAria = `${t.common.subscribeLabel} ${t.common.opensInNewTab}`;
   const headlineLines = t.hero.headline.split(/(?<=[.।])\s+/);
 
@@ -152,41 +149,6 @@ export default async function HomePage() {
           </div>
         </Section>
       ) : null}
-
-      {/* ───── Shelves ───── */}
-      <Section labelledBy="shelves-title">
-        <ChapterHeader badge={t.home.shelvesBadge} title={t.home.shelvesTitle} id="shelves-title" object="book-cover" color="#7CB8FF" objectSize={96} />
-        <nav aria-label={t.shelves.label} className="mt-8">
-          <ul className="flex flex-wrap gap-3" role="list">
-            {categories.map((c) => (
-              <li key={c.id}>
-                <Chip href={`/stories?shelf=${c.id}`}>
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={`/objects/${c.object}.svg`} alt="" width={28} height={28} loading="lazy" className="h-7 w-7" />
-                  {loc(c.label, locale)}
-                  <span className="rounded-full bg-plum px-2 py-0.5 text-xs text-cream">{c.count}</span>
-                </Chip>
-              </li>
-            ))}
-            <li>
-              <Chip href="/stories?format=short">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src="/objects/alarm-clock.svg" alt="" width={28} height={28} loading="lazy" className="h-7 w-7" />
-                {t.shelves.shorts}
-                <span className="rounded-full bg-plum px-2 py-0.5 text-xs text-cream">{shortsCount}</span>
-              </Chip>
-            </li>
-            <li>
-              <Chip href="/stories?lang=bn" lang="bn">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src="/objects/open-book.svg" alt="" width={28} height={28} loading="lazy" className="h-7 w-7" />
-                {t.shelves.bangla}
-                <span className="rounded-full bg-plum px-2 py-0.5 text-xs text-cream">{banglaCount}</span>
-              </Chip>
-            </li>
-          </ul>
-        </nav>
-      </Section>
 
       {/* ───── Story grid ───── */}
       <Section labelledBy="grid-title">
