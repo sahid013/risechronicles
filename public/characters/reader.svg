@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 400" role="img" aria-label="A young woman with curly hair reading an open book">
+<path d="M62 76c-8-36 14-60 40-60s46 22 40 56c6 24 8 54-6 70-12-8-14-26-14-34H82c0 10-4 28-16 34-12-16-10-44-4-66z" fill="#3B2416"/>
+<g fill="#4A2E1C"><circle cx="64" cy="104" r="9"/><circle cx="138" cy="104" r="9"/><circle cx="68" cy="128" r="8"/><circle cx="134" cy="128" r="8"/></g>
+<rect x="90" y="94" width="20" height="24" rx="7" fill="#AD7748"/>
+<path d="M78 226h46l-5 144h-16l-3-112-4 112H81z" fill="#5CCFB8"/>
+<path d="M102 226h22l-5 144h-16z" fill="#4FBBA5"/>
+<path d="M79 366h20v14c0 4-3 7-7 7H70c-4 0-7-4-4-8z" fill="#FF8FBF"/><path d="M103 366h18l12 13c3 3 1 8-3 8h-21c-3 0-6-3-6-7z" fill="#FF8FBF"/>
+<path d="M66 124c10-8 22-10 34-10s24 2 34 10l6 64-6 44H66l-6-44z" fill="#FFC94A"/>
+<path d="M90 114l10 14 10-14z" fill="#AD7748"/>
+<path d="M68 126c-12 6-16 24-16 46l2 22h16l-2-24c0-14 2-30 8-38z" fill="#FFC94A"/><path d="M132 126c12 6 16 24 16 46l-2 22h-16l2-24c0-14-2-30-8-38z" fill="#FFC94A"/>
+<path d="M58 132c-2 8-3 16-3 24" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+<path d="M62 190l20 16M138 190l-20 16" stroke="#C68B59" stroke-width="14" stroke-linecap="round"/>
+<path d="M62 176c12-4 26-2 38 6 12-8 26-10 38-6v34c-12-4-26-2-38 6-12-8-26-10-38-6z" fill="#B59CFF"/>
+<path d="M66 172c11-3 23-1 34 6v32c-11-6-23-8-34-6z" fill="#FFFAF0"/><path d="M134 172c-11-3-23-1-34 6v32c11-6 23-8 34-6z" fill="#FFF3DD"/>
+<path d="M74 184c7-1 14 0 20 3M74 194c7-1 14 0 20 3M106 187c6-3 13-4 20-3M106 197c6-3 13-4 20-3" stroke="#E8D7B6" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="66" cy="196" r="8" fill="#C68B59"/><circle cx="134" cy="196" r="8" fill="#C68B59"/>
+<ellipse cx="73" cy="68" rx="5" ry="8" fill="#B57C4C"/><ellipse cx="127" cy="68" rx="5" ry="8" fill="#B57C4C"/>
+<ellipse cx="100" cy="66" rx="27" ry="31" fill="#C68B59"/>
+<path d="M72 62c0-24 14-38 30-38s28 14 27 38c-8-12-18-18-30-16-12 2-20 8-27 16z" fill="#3B2416"/>
+<g fill="#4A2E1C"><circle cx="76" cy="44" r="7"/><circle cx="88" cy="32" r="8"/><circle cx="104" cy="28" r="8"/><circle cx="119" cy="34" r="7"/><circle cx="127" cy="48" r="6"/></g>
+<path d="M81 55q7-4 13 0M106 55q7-4 13 0" stroke="#2E1B10" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M80 67q8-7 16 0q-8 6-16 0z" fill="#fff"/><path d="M104 67q8-7 16 0q-8 6-16 0z" fill="#fff"/>
+<circle cx="88" cy="67" r="4.3" fill="#3A2112"/><circle cx="112" cy="67" r="4.3" fill="#3A2112"/>
+<circle cx="89.5" cy="65.5" r="1.4" fill="#fff"/><circle cx="113.5" cy="65.5" r="1.4" fill="#fff"/>
+<path d="M80 67q8-7 16 0M104 67q8-7 16 0" stroke="#2A1A10" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+<path d="M100 71q-3 8-1 11q2 2 5 0" stroke="#9C643A" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<ellipse cx="82" cy="80" rx="6" ry="3.5" fill="#E08A74" opacity=".45"/><ellipse cx="118" cy="80" rx="6" ry="3.5" fill="#E08A74" opacity=".45"/>
+<path d="M91 88q5-3 9-1q4-2 9 1q-9 3-18 0z" fill="#8E3B3B"/><path d="M91 88q9 8 18 0q-9 2-18 0z" fill="#B85A55"/>
+</svg>

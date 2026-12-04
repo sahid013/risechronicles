@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Light bulb with an idea">
+<style>.g{animation:g 3s ease-in-out infinite;transform-origin:100px 80px}@keyframes g{0%,100%{opacity:.35;transform:scale(.95)}50%{opacity:.8;transform:scale(1.06)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<g class="g" stroke="#FFD21F" stroke-width="7" stroke-linecap="round"><path d="M100 14v12M40 40l9 9M160 40l-9 9M22 88h12M166 88h12"/></g>
+<path d="M100 32a52 52 0 0 0-30 94c6 5 8 10 8 16h44c0-6 2-11 8-16a52 52 0 0 0-30-94z" fill="#FFE680" stroke="#E0B92E" stroke-width="5" stroke-linejoin="round"/>
+<path d="M88 140v-28l12 10 12-10v28" fill="none" stroke="#E0B92E" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="76" y="142" width="48" height="30" rx="8" fill="#C9D2DE" stroke="#8A96A8" stroke-width="5"/>
+<path d="M78 152h44M78 162h44" stroke="#8A96A8" stroke-width="4"/>
+<path d="M90 176h20" stroke="#8A96A8" stroke-width="7" stroke-linecap="round"/>
+<path d="M72 74c3-12 11-20 22-24" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+</svg>

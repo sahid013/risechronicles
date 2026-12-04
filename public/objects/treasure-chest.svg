@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Treasure chest">
+<style>.gl{animation:g 3s ease-in-out infinite;transform-origin:100px 90px}@keyframes g{0%,100%{opacity:.4}50%{opacity:.9}}.ld{animation:l 4s ease-in-out infinite;transform-origin:30px 92px}@keyframes l{0%,100%{transform:rotate(0)}50%{transform:rotate(-6deg)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<path class="gl" d="M58 90 40 30h120l-18 60z" fill="#FFE680"/>
+<g fill="#FFD21F" stroke="#D99A1E" stroke-width="3"><circle cx="76" cy="88" r="10"/><circle cx="98" cy="82" r="10"/><circle cx="120" cy="88" r="10"/></g>
+<rect x="30" y="96" width="140" height="76" rx="12" fill="#E8944A" stroke="#B86A2A" stroke-width="5"/>
+<g class="ld"><path d="M30 96c0-28 20-42 70-42s70 14 70 42z" fill="#F0A35C" stroke="#B86A2A" stroke-width="5" stroke-linejoin="round"/>
+<path d="M56 96c0-24 6-36 4-40M144 96c0-24-6-36-4-40" stroke="#F5C242" stroke-width="9"/></g>
+<path d="M56 98v74M144 98v74" stroke="#F5C242" stroke-width="10"/>
+<rect x="86" y="104" width="28" height="30" rx="7" fill="#FFD21F" stroke="#D99A1E" stroke-width="4"/><circle cx="100" cy="116" r="4" fill="#B86A2A"/>
+<path d="M42 116v30" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+</svg>

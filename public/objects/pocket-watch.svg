@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Pocket watch with chain">
+<style>.m{animation:r 12s linear infinite;transform-origin:110px 118px}.h{animation:r 60s linear infinite;transform-origin:110px 118px}@keyframes r{to{transform:rotate(360deg)}}.sw{animation:sw 4s ease-in-out infinite;transform-origin:110px 30px}@keyframes sw{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<path d="M22 60c10 10 22 8 30 0s20-10 30 0 22 8 28-4" fill="none" stroke="#D99A1E" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 9"/>
+<path d="M22 60c10 10 22 8 30 0s20-10 30 0 22 8 28-4" fill="none" stroke="#F5C242" stroke-width="7" stroke-linecap="round" stroke-dasharray="8 6"/>
+<g class="sw"><circle cx="110" cy="38" r="10" fill="none" stroke="#D99A1E" stroke-width="5"/><rect x="100" y="46" width="20" height="14" rx="4" fill="#F5C242" stroke="#D99A1E" stroke-width="4"/>
+<circle cx="110" cy="118" r="62" fill="#F5C242" stroke="#D99A1E" stroke-width="6"/><circle cx="110" cy="118" r="48" fill="#FFFAF0" stroke="#E7B54A" stroke-width="4"/>
+<g fill="#C9A0FF"><circle cx="110" cy="78" r="4"/><circle cx="150" cy="118" r="4"/><circle cx="110" cy="158" r="4"/><circle cx="70" cy="118" r="4"/></g>
+<path class="h" d="M110 118V92" stroke="#5B3A75" stroke-width="6" stroke-linecap="round"/><path class="m" d="M110 118h30" stroke="#7CB8FF" stroke-width="5" stroke-linecap="round"/>
+<circle cx="110" cy="118" r="6" fill="#FF8FBF"/>
+<path d="M66 92c6-12 16-20 28-24" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".9"/></g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Quote card">
+<style>.q{animation:p 4.5s ease-in-out infinite;transform-origin:70px 70px}@keyframes p{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x="24" y="40" width="152" height="124" rx="20" fill="#FFFAF0" stroke="#E2CFA6" stroke-width="5" transform="rotate(-3 100 102)"/>
+<g class="q"><path d="M44 96c0-24 12-38 30-42l4 10c-10 4-15 10-15 18h12v26H44zM86 96c0-24 12-38 30-42l4 10c-10 4-15 10-15 18h12v26H86z" fill="#F5C242" stroke="#D99A1E" stroke-width="4" stroke-linejoin="round"/></g>
+<path d="M60 134h88M60 148h62" stroke="#C9B8FF" stroke-width="7" stroke-linecap="round"/>
+<path d="M48 64c4-5 9-8 15-9" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+</svg>

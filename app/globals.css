@@ -1,0 +1,280 @@
+@import 'tailwindcss';
+
+/* ───────────────── Brand tokens (mirror config/site.ts) ───────────────── */
+@theme {
+  --color-plum: #2a0f45;
+  --color-plum-soft: rgb(42 15 69 / 0.85);
+  --color-story-yellow: #ffd21f;
+  --color-gold: #f5c242;
+  --color-gold-deep: #d99a1e;
+  --color-cream: #fffaf0;
+  --color-sky-1: #bfe8ff;
+  --color-sky-2: #dff4ff;
+  --color-sky-3: #f4fbff;
+  --color-mint-1: #cfeede;
+  --color-mint-2: #b5e2cb;
+  --color-yt: #e8303f;
+
+  --font-display: var(--font-anton), var(--font-hind), Impact, 'Arial Narrow', sans-serif;
+  --font-ui: var(--font-fredoka), var(--font-hind), ui-rounded, system-ui, sans-serif;
+  --font-body: var(--font-nunito), var(--font-hind), system-ui, sans-serif;
+
+  --ease-soft-back: cubic-bezier(0.3, 1.18, 0.6, 1); /* ≈25% of a normal back-out overshoot */
+  --ease-calm: cubic-bezier(0.45, 0, 0.25, 1);
+}
+
+:root {
+  --purple: #2a0f45;
+  --yellow: #ffd21f;
+  --cream: #fffaf0;
+  --sky-1: #bfe8ff;
+  --sky-2: #dff4ff;
+  --sky-3: #f4fbff;
+  --story: #5ccfb8;
+  color-scheme: light; /* The brand is a bright, light theme by design. */
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--sky-3);
+  color: var(--purple);
+  font-family: var(--font-body);
+  overflow-x: clip;
+  min-height: 100dvh;
+}
+
+:lang(bn) {
+  font-family: var(--font-hind), var(--font-body);
+}
+
+::selection {
+  background: var(--yellow);
+  color: var(--purple);
+}
+
+/* Visible, on-brand focus ring everywhere. */
+:focus-visible {
+  outline: 3px solid var(--purple);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 7px var(--yellow);
+  border-radius: 10px;
+}
+
+/* ───────────────── House text: the signature look ───────────────── */
+.house-text {
+  --ht-fill: var(--cream);
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  line-height: 1.05;
+  letter-spacing: 0.03em;
+  color: var(--ht-fill);
+  /* Outline: centred stroke, painted under the fill. */
+  -webkit-text-stroke: var(--ht-stroke, 0.16em) var(--purple);
+  paint-order: stroke fill;
+  /* Hard purple drop shadow down-right, no blur. */
+  filter: drop-shadow(0.07em 0.07em 0 var(--purple));
+  transform: skewX(-9deg);
+  /* Slant from the bottom-left so lines never lean out past the left margin. */
+  transform-origin: 0 100%;
+  overflow-wrap: anywhere;
+  hyphens: manual;
+  text-wrap: balance;
+}
+.house-text:lang(bn) {
+  --ht-stroke: 0.11em;
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+.house-text--inline {
+  display: inline-block;
+}
+
+/* ───────────────── Reading text ───────────────── */
+.prose-read {
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--color-plum-soft);
+}
+
+/* ───────────────── Light backdrop ───────────────── */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -10;
+  overflow: hidden;
+  background: linear-gradient(180deg, var(--sky-1) 0%, var(--sky-2) 48%, var(--sky-3) 100%);
+  pointer-events: none;
+}
+.backdrop__blob {
+  position: absolute;
+  border-radius: 9999px;
+  opacity: 0.55;
+  /* Pre-blurred with a soft gradient: no costly CSS blur filter. */
+  background: radial-gradient(closest-side, var(--blob) 0%, color-mix(in srgb, var(--blob) 55%, transparent) 45%, transparent 100%);
+  animation: blob-drift var(--dur, 60s) var(--ease-calm) infinite alternate;
+  will-change: transform;
+}
+.backdrop__dots {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle, rgba(60, 110, 150, 0.1) 2px, transparent 2.6px),
+    radial-gradient(circle, rgba(60, 110, 150, 0.1) 2px, transparent 2.6px);
+  background-size: 45px 90px;
+  background-position: 0 0, 22.5px 45px;
+}
+
+@keyframes blob-drift {
+  from { transform: translate3d(calc(var(--drift, 6vw) * -1), 0, 0); }
+  to { transform: translate3d(var(--drift, 6vw), 1.5vh, 0); }
+}
+
+/* Mint floor band: objects and characters stand on it. */
+.floor-band {
+  position: relative;
+  background: linear-gradient(180deg, #cfeede 0%, #b5e2cb 100%);
+  border-top: 4px solid #ffffff;
+  box-shadow: 0 -2px 0 rgb(255 255 255 / 0.55);
+}
+
+/* ───────────────── Motion ───────────────── */
+@keyframes pop-in {
+  0% { opacity: 0; transform: scale(0.6); }
+  70% { opacity: 1; transform: scale(1.035); }
+  100% { opacity: 1; transform: scale(1); }
+}
+@keyframes grow-in {
+  0% { opacity: 0; transform: scaleY(0.2) scaleX(0.7); }
+  70% { opacity: 1; transform: scaleY(1.03) scaleX(1); }
+  100% { opacity: 1; transform: scale(1); }
+}
+@keyframes fall-in {
+  0% { opacity: 0; transform: translateY(-140px); }
+  60% { opacity: 1; transform: translateY(5px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes rise-in {
+  0% { opacity: 0; transform: translateY(24px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-9px); }
+}
+@keyframes sway {
+  0%, 100% { transform: rotate(-2.5deg); }
+  50% { transform: rotate(2.5deg); }
+}
+@keyframes pulse-soft {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+}
+@keyframes spin-slow {
+  to { transform: rotate(360deg); }
+}
+@keyframes bell-ring {
+  0%, 62%, 100% { transform: rotate(0); }
+  66% { transform: rotate(14deg); }
+  72% { transform: rotate(-12deg); }
+  78% { transform: rotate(8deg); }
+  84% { transform: rotate(-5deg); }
+  90% { transform: rotate(2deg); }
+}
+@keyframes float-out {
+  0% { opacity: 0; transform: translate(0, 40px) scale(0.5); }
+  60% { opacity: 1; }
+  100% { opacity: 1; transform: translate(var(--fx, 0), var(--fy, -60px)) scale(1); }
+}
+
+/* Entry animations. Elements stay visible without JS; with JS they wait until in view. */
+[data-animate] {
+  animation-duration: 0.75s;
+  animation-timing-function: var(--ease-soft-back);
+  animation-fill-mode: both;
+}
+.js [data-animate]:not([data-inview]) {
+  opacity: 0;
+  animation-name: none !important;
+}
+[data-animate='pop'] { animation-name: pop-in; }
+[data-animate='grow'] { animation-name: grow-in; transform-origin: 50% 100%; }
+[data-animate='fall'] { animation-name: fall-in; animation-duration: 0.9s; }
+[data-animate='rise'] { animation-name: rise-in; animation-timing-function: var(--ease-calm); animation-duration: 0.6s; }
+
+.idle-float { animation: float 6s ease-in-out infinite; }
+.idle-sway { animation: sway 7s ease-in-out infinite; transform-origin: 50% 90%; }
+.idle-pulse { animation: pulse-soft 4.5s ease-in-out infinite; }
+.rays { animation: spin-slow 70s linear infinite; }
+.bell { animation: bell-ring 3.2s ease-in-out infinite; transform-origin: 50% 15%; }
+
+/* Hero objects rising out of the book. */
+.float-out {
+  animation: float-out 1.4s var(--ease-soft-back) both;
+}
+
+/* Caption-style highlight: words appear one by one, current word yellow then cream. */
+.caption-word {
+  display: inline-block;
+  opacity: 0;
+  color: var(--cream);
+  transition: opacity 0.18s ease-out, color 0.45s ease-out, transform 0.25s var(--ease-soft-back);
+  transform: translateY(6px);
+}
+.caption-word[data-state='shown'],
+.caption-word[data-state='current'] {
+  opacity: 1;
+  transform: translateY(0);
+}
+.caption-word[data-state='current'] {
+  color: var(--yellow);
+}
+html:not(.js) .caption-word {
+  opacity: 1;
+  transform: none;
+}
+
+/* Cards lift gently on hover. */
+.lift {
+  transition: transform 0.35s var(--ease-soft-back), box-shadow 0.35s ease;
+}
+.lift:hover {
+  transform: translateY(-4px);
+}
+
+/* Horizontal scrollers. */
+.scroller {
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+}
+.scroller::-webkit-scrollbar { display: none; }
+.scroller > * { scroll-snap-align: start; }
+
+/* ───────────────── Reduced motion: no drift, float, rays or bounces ───────────────── */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    animation-delay: 0ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  .backdrop__blob,
+  .idle-float,
+  .idle-sway,
+  .idle-pulse,
+  .rays,
+  .bell {
+    animation: none !important;
+  }
+  .caption-word { opacity: 1 !important; transform: none !important; }
+}

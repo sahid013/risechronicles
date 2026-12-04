@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Money jar filling with coins">
+<style>.f{animation:fill 1.8s cubic-bezier(.3,1.15,.6,1) .3s both}@keyframes fill{from{transform:translateY(80px)}to{transform:translateY(0)}}.c{animation:drop 3.4s ease-in 2s infinite}@keyframes drop{0%{transform:translateY(-40px);opacity:0}25%{opacity:1}55%,100%{transform:translateY(44px);opacity:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs><clipPath id="j"><path d="M52 66h96v92a18 18 0 0 1-18 18H70a18 18 0 0 1-18-18z"/></clipPath></defs>
+<g class="c"><circle cx="100" cy="30" r="11" fill="#FFD21F" stroke="#D99A1E" stroke-width="4"/></g>
+<path d="M52 66h96v92a18 18 0 0 1-18 18H70a18 18 0 0 1-18-18z" fill="#DFF6FF"/>
+<g clip-path="url(#j)"><g class="f"><rect x="40" y="108" width="120" height="80" fill="#F5C242"/>
+<g fill="#FFD21F" stroke="#D99A1E" stroke-width="3"><circle cx="70" cy="110" r="12"/><circle cx="96" cy="104" r="12"/><circle cx="122" cy="112" r="12"/><circle cx="84" cy="130" r="12"/><circle cx="112" cy="134" r="12"/></g></g></g>
+<path d="M52 66h96v92a18 18 0 0 1-18 18H70a18 18 0 0 1-18-18z" fill="none" stroke="#7FBFD9" stroke-width="5" stroke-linejoin="round"/>
+<rect x="46" y="46" width="108" height="24" rx="10" fill="#7FDC6A" stroke="#4FAF3F" stroke-width="5"/>
+<rect x="86" y="52" width="28" height="7" rx="3.5" fill="#4FAF3F"/>
+<path d="M64 84v54" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+</svg>

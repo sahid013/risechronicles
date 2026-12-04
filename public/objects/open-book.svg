@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Open book with light rising">
+<style>.l{animation:glow 3.2s ease-in-out infinite;transform-origin:100px 120px}.s{animation:tw 2.4s ease-in-out infinite}.s2{animation-delay:1.1s}@keyframes glow{0%,100%{opacity:.55;transform:scaleY(.94)}50%{opacity:.95;transform:scaleY(1.04)}}@keyframes tw{0%,100%{opacity:.3;transform:translateY(0)}50%{opacity:1;transform:translateY(-6px)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<g class="l"><path d="M100 122 54 22h92z" fill="#FFE680" opacity=".55"/><path d="M100 122 80 18h40z" fill="#FFF3B8" opacity=".9"/></g>
+<g class="s" fill="#FFD21F"><path d="M58 52l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></g><g class="s s2" fill="#FFD21F"><path d="M146 40l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z"/></g>
+<path d="M18 128c26-8 56-6 82 8 26-14 56-16 82-8v42c-26-8-56-6-82 8-26-14-56-16-82-8z" fill="#7CB8FF" stroke="#4F8BD1" stroke-width="5" stroke-linejoin="round"/>
+<path d="M26 118c24-8 50-6 74 8v40c-24-13-50-15-74-8z" fill="#FFF6E0" stroke="#D9B98A" stroke-width="5" stroke-linejoin="round"/>
+<path d="M174 118c-24-8-50-6-74 8v40c24-13 50-15 74-8z" fill="#FFFDF5" stroke="#D9B98A" stroke-width="5" stroke-linejoin="round"/>
+<g stroke="#E8D2A8" stroke-width="4" stroke-linecap="round"><path d="M40 132c14-3 29-2 44 4M40 145c14-3 29-2 44 4M116 136c15-6 30-7 44-4M116 149c15-6 30-7 44-4"/></g>
+<path d="M34 124c8-2 16-2 22-1" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Violin">
+<style>.bw{animation:bw 2.8s ease-in-out infinite}@keyframes bw{0%,100%{transform:translate(-8px,-6px)}50%{transform:translate(8px,6px)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<g transform="rotate(-18 100 100)">
+<rect x="94" y="10" width="12" height="70" rx="5" fill="#A0662F" stroke="#7A4A1F" stroke-width="4"/>
+<path d="M100 6c-8 0-10 8-6 12h12c4-4 2-12-6-12z" fill="#A0662F" stroke="#7A4A1F" stroke-width="4"/>
+<path d="M100 66c-20 0-34 10-34 26 0 8 6 12 6 18s-10 10-10 24c0 20 18 36 38 36s38-16 38-36c0-14-10-18-10-24s6-10 6-18c0-16-14-26-34-26z" fill="#E8944A" stroke="#B86A2A" stroke-width="5" stroke-linejoin="round"/>
+<path d="M84 106c4 6 4 14 0 20M116 106c-4 6-4 14 0 20" fill="none" stroke="#8A4F24" stroke-width="4" stroke-linecap="round"/>
+<rect x="88" y="140" width="24" height="8" rx="3" fill="#8A4F24"/>
+<path d="M96 20v122M104 20v122" stroke="#FFF3D6" stroke-width="1.8"/>
+<path d="M76 84c4-6 10-10 16-12" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".85"/>
+</g>
+<g class="bw"><path d="M34 160 168 54" stroke="#B86A2A" stroke-width="6" stroke-linecap="round"/><path d="M40 164 172 60" stroke="#FFF6E0" stroke-width="2.5"/></g>
+</svg>

@@ -1,0 +1,98 @@
+{
+  "_comment": "EXAMPLE ONLY. Files starting with _ are never published. Copy this file to <slug>.json, change everything, and delete this _comment line. Video ids below are fake.",
+  "slug": "the-gift-of-the-magi",
+  "title": { "en": "The Gift of the Magi", "bn": "দ্য গিফট অব দ্য ম্যাজাই" },
+  "author": { "en": "O. Henry", "bn": "ও. হেনরি" },
+  "category": "classic-literature",
+  "color": "#5CCFB8",
+  "object": "pocket-watch",
+  "publishedAt": "2026-01-15",
+  "publicDomain": true,
+  "featured": true,
+  "hook": {
+    "en": "Two poor lovers, one Christmas, and two gifts that go perfectly wrong.",
+    "bn": "দুজন গরিব প্রেমিক, একটি বড়দিন, আর দুটি উপহার যা একদম উল্টো হয়ে যায়।"
+  },
+  "summary": {
+    "en": "It is Christmas Eve in New York, and Della has only one dollar and eighty-seven cents. She wants to buy a special gift for her husband, Jim. They are poor, but they own two treasures: Della's long, beautiful hair and Jim's gold watch, which once belonged to his father. Della makes a brave choice. She sells her hair for twenty dollars and buys a fine chain for Jim's watch. That evening, Jim comes home and stares at her short hair. He is not angry. He is surprised. Then he gives her his gift: a set of lovely combs for her long hair. He sold his watch to buy them. Now neither gift can be used. But they both understand something bigger. Each one gave away the thing they loved most, out of love for the other.",
+    "bn": "নিউ ইয়র্কে বড়দিনের আগের রাত। ডেলার কাছে আছে মাত্র এক ডলার সাতাশি সেন্ট। সে তার স্বামী জিমের জন্য একটি বিশেষ উপহার কিনতে চায়। তারা গরিব, কিন্তু তাদের দুটি ধন আছে: ডেলার লম্বা, সুন্দর চুল আর জিমের সোনার ঘড়ি, যা একসময় তার বাবার ছিল। ডেলা সাহস করে তার চুল বিক্রি করে দেয় আর জিমের ঘড়ির জন্য একটি সুন্দর চেইন কেনে। সন্ধ্যায় জিম বাড়ি ফিরে তার ছোট চুলের দিকে তাকিয়ে থাকে। তারপর সে নিজের উপহার দেয়: ডেলার লম্বা চুলের জন্য সুন্দর চিরুনি। সেগুলো কিনতে সে তার ঘড়ি বিক্রি করেছে। এখন কোনো উপহারই কাজে লাগবে না। কিন্তু তারা দুজনেই বড় একটা কথা বোঝে: দুজনেই ভালোবাসার জন্য নিজের সবচেয়ে প্রিয় জিনিসটা ছেড়ে দিয়েছে।"
+  },
+  "lessons": [
+    {
+      "title": { "en": "Real love means giving, not counting.", "bn": "আসল ভালোবাসা মানে দেওয়া, হিসাব করা নয়।" },
+      "body": {
+        "en": "Della and Jim never ask what they will get back. They only think about making the other person happy.",
+        "bn": "ডেলা আর জিম কখনো জিজ্ঞেস করে না বদলে কী পাবে। তারা শুধু ভাবে কীভাবে অন্যজনকে খুশি করা যায়।"
+      }
+    },
+    {
+      "title": { "en": "The best gifts cost something of yourself.", "bn": "সেরা উপহারে নিজের কিছু একটা দিতে হয়।" },
+      "body": {
+        "en": "The comb and the chain are nice, but the real gifts are the hair and the watch they gave up. Sacrifice is what makes a gift special.",
+        "bn": "চিরুনি আর চেইন সুন্দর, কিন্তু আসল উপহার হলো ছেড়ে দেওয়া চুল আর ঘড়ি। ত্যাগই উপহারকে বিশেষ করে তোলে।"
+      }
+    },
+    {
+      "title": { "en": "What we share matters more than what we own.", "bn": "আমাদের কী আছে তার চেয়ে আমরা কী ভাগ করি সেটাই বড়।" },
+      "body": {
+        "en": "At the end they have less money and fewer treasures. But they have more of what really counts: each other.",
+        "bn": "শেষে তাদের টাকা কম, ধনও কম। কিন্তু যা সত্যিই জরুরি, তা আরও বেশি আছে: একে অপরকে।"
+      }
+    }
+  ],
+  "characters": [
+    {
+      "name": { "en": "Della", "bn": "ডেলা" },
+      "description": { "en": "A young wife with beautiful long hair. Brave, loving and a little dramatic.", "bn": "সুন্দর লম্বা চুলের এক তরুণী স্ত্রী। সাহসী, ভালোবাসায় ভরা, একটু নাটুকে।" }
+    },
+    {
+      "name": { "en": "Jim", "bn": "জিম" },
+      "description": { "en": "Della's husband. Quiet and hard-working, he treasures his father's gold watch.", "bn": "ডেলার স্বামী। শান্ত আর পরিশ্রমী, বাবার সোনার ঘড়িটি তার খুব প্রিয়।" }
+    },
+    {
+      "name": { "en": "Madame Sofronie", "bn": "মাদাম সফ্রোনি" },
+      "description": { "en": "The shop owner who buys Della's hair for twenty dollars.", "bn": "দোকানের মালিক, যিনি বিশ ডলারে ডেলার চুল কিনে নেন।" }
+    }
+  ],
+  "quote": {
+    "text": { "en": "Of all who give and receive gifts, such as they are wisest.", "bn": "যারা উপহার দেয় আর নেয়, তাদের সবার মধ্যে এরাই সবচেয়ে জ্ঞানী।" },
+    "speaker": { "en": "The narrator", "bn": "কথক" },
+    "source": "The Gift of the Magi (1905)"
+  },
+  "question": {
+    "en": "What is the one thing you would never sell, and who would you give it up for?",
+    "bn": "কোন জিনিসটা আপনি কখনো বিক্রি করবেন না, আর কার জন্য সেটা ছেড়ে দেবেন?"
+  },
+  "videos": [
+    {
+      "youtubeId": "EXAMPLEid01",
+      "title": "The Gift of the Magi Summary | O. Henry Explained Simply",
+      "format": "long",
+      "language": "en",
+      "durationSec": 562,
+      "thumbnail": "https://i.ytimg.com/vi/EXAMPLEid01/maxresdefault.jpg",
+      "publishedAt": "2026-01-15"
+    },
+    {
+      "youtubeId": "EXAMPLEid02",
+      "title": "She sold her hair for him #shorts",
+      "format": "short",
+      "language": "en",
+      "durationSec": 48,
+      "thumbnail": "https://i.ytimg.com/vi/EXAMPLEid02/hqdefault.jpg",
+      "publishedAt": "2026-01-17"
+    },
+    {
+      "youtubeId": "EXAMPLEid03",
+      "title": "দ্য গিফট অব দ্য ম্যাজাই | সহজ বাংলায় গল্প",
+      "format": "long",
+      "language": "bn",
+      "durationSec": 590,
+      "thumbnail": "https://i.ytimg.com/vi/EXAMPLEid03/hqdefault.jpg",
+      "publishedAt": "2026-01-22"
+    }
+  ],
+  "seo": {
+    "description": "The Gift of the Magi by O. Henry, explained in simple English. A short animated summary for students, with characters and key lessons."
+  }
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Crown">
+<style>.sp{animation:t 2.6s ease-in-out infinite}@keyframes t{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:1;transform:scale(1)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<path d="M30 70l34 30 36-50 36 50 34-30-14 86H44z" fill="#FFD21F" stroke="#D99A1E" stroke-width="6" stroke-linejoin="round"/>
+<rect x="40" y="148" width="120" height="24" rx="8" fill="#F5C242" stroke="#D99A1E" stroke-width="6"/>
+<circle cx="30" cy="68" r="10" fill="#FF8FBF" stroke="#D9608F" stroke-width="4"/><circle cx="100" cy="46" r="11" fill="#7CB8FF" stroke="#4F8BD1" stroke-width="4"/><circle cx="170" cy="68" r="10" fill="#7FDC6A" stroke="#4FAF3F" stroke-width="4"/>
+<path d="M100 112l12 14-12 14-12-14z" fill="#FF8FBF" stroke="#D9608F" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="64" cy="128" r="7" fill="#5CCFB8" stroke="#3FA693" stroke-width="3"/><circle cx="136" cy="128" r="7" fill="#5CCFB8" stroke="#3FA693" stroke-width="3"/>
+<path d="M52 108l10 6" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<g class="sp" style="transform-origin:150px 36px"><path d="M150 26l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#fff"/></g>
+</svg>

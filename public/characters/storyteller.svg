@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 400" role="img" aria-label="A friendly grey-haired storyteller with a beard, raising one hand as he tells a story">
+<rect x="89" y="96" width="22" height="22" rx="7" fill="#DDA57C"/>
+<path d="M74 228h52l-4 142h-18l-4-110-4 110H78z" fill="#6B5A8E"/><path d="M100 228h26l-4 142h-18z" fill="#5E4E80"/>
+<path d="M76 366h22v14c0 4-3 7-7 7H68c-4 0-7-4-4-8z" fill="#A0662F"/><path d="M104 366h20l12 13c3 3 1 8-3 8h-23c-3 0-6-3-6-7z" fill="#A0662F"/>
+<path d="M62 126c10-9 24-12 38-12s28 3 38 12l6 64-4 44H60l-4-44z" fill="#B59CFF"/>
+<path d="M88 116h24l-4 116h-16z" fill="#FFFAF0"/>
+<g fill="#9D82EE"><circle cx="100" cy="150" r="3"/><circle cx="100" cy="172" r="3"/><circle cx="100" cy="194" r="3"/></g>
+<path d="M64 128c-12 6-16 24-16 46l2 24h16l-2-26c0-14 2-30 8-38z" fill="#B59CFF"/>
+<path d="M136 128c14-2 24-14 30-32l-14-6c-6 14-12 22-20 24z" fill="#B59CFF"/>
+<path d="M54 134c-2 8-3 16-3 24" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+<circle cx="58" cy="204" r="9" fill="#F2C29B"/>
+<path d="M160 92c-2-8 0-14 2-22 1-3 5-3 6 0l1 10 3-14c1-3 5-3 6 0l-1 14 5-11c1-3 5-2 5 1l-3 14 4-6c2-2 5-1 5 2l-6 14c-3 7-10 10-17 8z" fill="#F2C29B"/>
+<ellipse cx="73" cy="66" rx="5" ry="8" fill="#E5AF88"/><ellipse cx="127" cy="66" rx="5" ry="8" fill="#E5AF88"/>
+<ellipse cx="100" cy="64" rx="27" ry="31" fill="#F2C29B"/>
+<path d="M73 70c2 24 12 40 27 40s25-16 27-40c-4 8-10 12-14 12-4-4-8-5-13-5s-9 1-13 5c-4 0-10-4-14-12z" fill="#E6E1DA"/>
+<path d="M90 84q10-5 20 0q-10 4-20 0z" fill="#D3CCC2"/>
+<path d="M74 58c-2-22 10-36 26-36s28 12 27 34c-4-8-10-12-16-14-10 2-24 4-37 16z" fill="#E6E1DA"/>
+<path d="M72 64c-4-6-4-12 0-18M128 64c4-6 4-12 0-18" stroke="#E6E1DA" stroke-width="7" stroke-linecap="round"/>
+<path d="M81 52q7-3 13 0M106 52q7-3 13 0" stroke="#BDB5AA" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+<path d="M80 63q8-6 16 0q-8 5-16 0z" fill="#fff"/><path d="M104 63q8-6 16 0q-8 5-16 0z" fill="#fff"/>
+<circle cx="88" cy="63" r="3.9" fill="#3F6F8F"/><circle cx="112" cy="63" r="3.9" fill="#3F6F8F"/>
+<circle cx="89.3" cy="61.7" r="1.3" fill="#fff"/><circle cx="113.3" cy="61.7" r="1.3" fill="#fff"/>
+<path d="M80 63q8-6 16 0M104 63q8-6 16 0" stroke="#7A5A48" stroke-width="1.6" fill="none"/>
+<path d="M100 67q-4 8-1 11q3 2 6 0" stroke="#D49A70" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<ellipse cx="81" cy="75" rx="6" ry="3.2" fill="#F09A8A" opacity=".45"/><ellipse cx="119" cy="75" rx="6" ry="3.2" fill="#F09A8A" opacity=".45"/>
+<path d="M92 90q8 7 16 0q-8 2-16 0z" fill="#C46A63"/>
+</svg>

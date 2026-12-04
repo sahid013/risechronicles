@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Cute skull">
+<style>.e{animation:k 5s ease-in-out infinite;transform-origin:100px 96px}@keyframes k{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.15)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<path d="M100 26c-40 0-66 26-66 62 0 22 10 36 24 44v22a10 10 0 0 0 10 10h64a10 10 0 0 0 10-10v-22c14-8 24-22 24-44 0-36-26-62-66-62z" fill="#FFF6E8" stroke="#D9C4A6" stroke-width="5" stroke-linejoin="round"/>
+<g class="e" fill="#5B3A75"><ellipse cx="74" cy="96" rx="17" ry="19"/><ellipse cx="126" cy="96" rx="17" ry="19"/></g>
+<circle cx="68" cy="90" r="5" fill="#fff"/><circle cx="120" cy="90" r="5" fill="#fff"/>
+<ellipse cx="56" cy="122" rx="9" ry="5" fill="#FFB3CF"/><ellipse cx="144" cy="122" rx="9" ry="5" fill="#FFB3CF"/>
+<path d="M94 122l6-9 6 9z" fill="#D9C4A6"/>
+<path d="M82 144v18M100 144v20M118 144v18" stroke="#D9C4A6" stroke-width="4" stroke-linecap="round"/>
+<path d="M60 50c8-8 18-12 28-13" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+</svg>

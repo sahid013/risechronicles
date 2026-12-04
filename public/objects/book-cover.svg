@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Book cover">
+<path d="M52 30h96a12 12 0 0 1 12 12v128H64a12 12 0 0 1-12-12z" fill="#FFF6E0" stroke="#D9B98A" stroke-width="5" stroke-linejoin="round"/>
+<path d="M44 26h96a12 12 0 0 1 12 12v122a8 8 0 0 1-8 8H56a12 12 0 0 1-12-12z" fill="#FF9E7A" stroke="#D9714E" stroke-width="5" stroke-linejoin="round"/>
+<path d="M60 28v138" stroke="#E8845F" stroke-width="5"/>
+<rect x="74" y="52" width="62" height="34" rx="8" fill="#FFFAF0" stroke="#E8845F" stroke-width="4"/>
+<path d="M84 64h42M90 75h30" stroke="#FFB79C" stroke-width="5" stroke-linecap="round"/>
+<path d="M118 26v40l10-8 10 8V26" fill="#FFD21F" stroke="#D99A1E" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="105" cy="124" r="14" fill="#FFC94A" stroke="#E8845F" stroke-width="4"/>
+<path d="M70 40c6-3 14-4 22-3" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".85"/>
+</svg>
