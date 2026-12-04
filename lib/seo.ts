@@ -57,7 +57,7 @@ export function organizationLd() {
     '@id': absoluteUrl('/#organization'),
     name: siteConfig.name,
     url: siteConfig.url,
-    logo: absoluteUrl('/icon.svg'),
+    logo: absoluteUrl('/logo.png'),
     slogan: siteConfig.tagline.en,
     description: siteConfig.positioning.en,
     sameAs: Object.values(siteConfig.social).filter(Boolean),
