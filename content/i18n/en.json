@@ -61,7 +61,12 @@
     "pollIntro": "You choose. The book with the most votes gets the next video.",
     "lessonFrom": "From {title}",
     "prevLesson": "Previous lesson",
-    "nextLesson": "Next lesson"
+    "nextLesson": "Next lesson",
+    "videosBadge": "FRESH FROM THE CHANNEL",
+    "videosTitle": "Latest videos",
+    "shortsTitle": "Latest Shorts",
+    "latestVideo": "Latest video",
+    "allVideos": "See all videos on YouTube"
   },
   "shelves": {
     "label": "Shelves",

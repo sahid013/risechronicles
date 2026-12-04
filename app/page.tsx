@@ -1,10 +1,7 @@
 import type { CSSProperties } from 'react';
 import Link from 'next/link';
-import { Character } from '@/components/brand/Character';
 import { ChapterHeader } from '@/components/brand/ChapterHeader';
 import { FloorBand } from '@/components/brand/FloorBand';
-import { Rays } from '@/components/brand/Rays';
-import { ToyObject } from '@/components/brand/ToyObject';
 import { NextStoryPoll } from '@/components/engage/NextStoryPoll';
 import { StudyNotesForm } from '@/components/engage/StudyNotesForm';
 import { SiteShell } from '@/components/layout/SiteShell';
@@ -22,16 +19,24 @@ import { getStoryRepository } from '@/lib/data';
 import { fill, getDictionary, loc } from '@/lib/i18n';
 import { cardLabels, formLabels, pollLabels } from '@/lib/labels';
 import { hasBangla, pickFeatured, primaryVideo, toCardData } from '@/lib/stories';
+import { getChannelVideos } from '@/lib/youtube';
 
-// Turn on ISR later with one line, e.g.: export const revalidate = 3600;
+// Re-read the YouTube channel feed at most once an hour (must be a literal; matches CHANNEL_FEED_REVALIDATE).
+export const revalidate = 3600;
 
 const HOME_GRID_LIMIT = 6;
+const HOME_VIDEO_LIMIT = 6;
+const HOME_SHORTS_LIMIT = 4;
 
 export default async function HomePage() {
   const locale = 'en' as const;
   const t = getDictionary(locale);
   const repo = await getStoryRepository();
-  const [stories, categories] = await Promise.all([repo.listStories(), repo.listCategories()]);
+  const [stories, categories, channelVideos] = await Promise.all([repo.listStories(), repo.listCategories(), getChannelVideos()]);
+  const longVideos = channelVideos.filter((v) => !v.isShort);
+  const shortVideos = channelVideos.filter((v) => v.isShort).slice(0, HOME_SHORTS_LIMIT);
+  const heroVideo = longVideos[0];
+  const moreVideos = longVideos.slice(1, 1 + HOME_VIDEO_LIMIT);
   const featured = pickFeatured(stories);
   const featuredVideo = featured ? primaryVideo(featured, locale) : null;
   const shortsCount = stories.filter((s) => s.videos.some((v) => v.format === 'short')).length;
@@ -56,9 +61,9 @@ export default async function HomePage() {
             <p className="inline-block -rotate-2 rounded-full border-4 border-plum bg-white px-4 py-1 font-ui text-sm font-bold tracking-wide text-plum shadow-[0_3px_0_var(--purple)]">
               ★ {t.hero.badge}
             </p>
-            <HouseText as="h1" id="hero-title" size="hero" className="mt-5">
+            <HouseText as="h1" id="hero-title" size="hero" className="house-text--lines mt-5" style={{ fontSize: 'clamp(2.35rem, 6.4vw, 5rem)' }}>
               {headlineLines.map((line, i) => (
-                <span key={line} className="block" style={i === headlineLines.length - 1 ? ({ color: 'var(--yellow)' } as CSSProperties) : undefined}>
+                <span key={line} className="block whitespace-nowrap" style={i === headlineLines.length - 1 ? ({ color: 'var(--yellow)' } as CSSProperties) : undefined}>
                   {line}
                 </span>
               ))}
@@ -80,38 +85,58 @@ export default async function HomePage() {
             </div>
           </div>
 
-          {/* Illustration: an open toy book on the floor, light rising, objects floating out. */}
-          <div className="relative z-10 mx-auto -mb-9 h-[300px] w-full max-w-[460px] sm:-mb-12 sm:h-[380px]" aria-hidden="true">
-            <span className="absolute inset-x-[-10%] bottom-9 top-0 overflow-hidden sm:bottom-12">
-              <Rays className="absolute bottom-0 left-1/2 h-[130%] w-[130%] -translate-x-1/2 translate-y-[45%] opacity-90" />
-            </span>
-            {siteConfig.heroObjects.map((name, i) => {
-              const pos = [
-                { left: '6%', bottom: '58%', fx: '-6px', fy: '-14px' },
-                { left: '28%', bottom: '76%', fx: '0px', fy: '-10px' },
-                { left: '56%', bottom: '74%', fx: '4px', fy: '-12px' },
-                { left: '70%', bottom: '58%', fx: '6px', fy: '-14px' },
-              ][i % 4]!;
-              return (
-                <span
-                  key={name}
-                  className="float-out absolute"
-                  style={{ left: pos.left, bottom: pos.bottom, animationDelay: `${0.5 + i * 0.18}s`, '--fx': pos.fx, '--fy': pos.fy } as CSSProperties}
-                >
-                  <ToyObject name={name} size={i % 2 ? 78 : 70} entry="none" idle={i % 2 ? 'sway' : 'float'} delayMs={i * 400} priority />
-                </span>
-              );
-            })}
-            <span className="absolute bottom-[-6px] left-1/2 -translate-x-1/2">
-              <ToyObject name="open-book" size={230} entry="grow" idle="none" onFloor priority />
-            </span>
-            <span className="absolute bottom-[-6px] right-[-4%] hidden sm:block">
-              <Character name="student" height={250} priority />
-            </span>
-          </div>
+          {/* The newest video from the channel, ready to play. */}
+          {heroVideo && (
+            <figure className="relative z-10 pb-8 lg:pb-14">
+              <LiteYouTube id={heroVideo.id} title={heroVideo.title} playLabel={fill(t.common.playVideo, { title: heroVideo.title })} thumbnail={heroVideo.thumbnail} priority />
+              <figcaption className="mt-4 flex items-baseline gap-2 font-ui text-base font-semibold leading-snug text-plum">
+                <span className="shrink-0 rounded-full bg-plum px-2.5 py-0.5 text-xs uppercase tracking-wide text-cream">{t.home.latestVideo}</span>
+                <span>{heroVideo.title}</span>
+              </figcaption>
+            </figure>
+          )}
         </div>
         <FloorBand />
       </section>
+
+      {/* ───── Latest videos from the channel ───── */}
+      {(moreVideos.length > 0 || shortVideos.length > 0) && (
+        <Section labelledBy="videos-title">
+          <ChapterHeader badge={t.home.videosBadge} title={t.home.videosTitle} id="videos-title" color="#FF9E7A" />
+          {moreVideos.length > 0 && (
+            <ul className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-3" role="list">
+              {moreVideos.map((v) => (
+                <li key={v.id}>
+                  <figure>
+                    <LiteYouTube id={v.id} title={v.title} playLabel={fill(t.common.playVideo, { title: v.title })} thumbnail={v.thumbnail} />
+                    <figcaption className="mt-3 font-ui text-base font-semibold leading-snug text-plum">{v.title}</figcaption>
+                  </figure>
+                </li>
+              ))}
+            </ul>
+          )}
+          {shortVideos.length > 0 && (
+            <>
+              <h3 className="mt-12 font-ui text-2xl font-bold text-plum">{t.home.shortsTitle}</h3>
+              <ul className="mt-5 grid grid-cols-2 gap-5 sm:gap-6 lg:grid-cols-4" role="list">
+                {shortVideos.map((v) => (
+                  <li key={v.id}>
+                    <figure>
+                      <LiteYouTube id={v.id} title={v.title} playLabel={fill(t.common.playVideo, { title: v.title })} thumbnail={v.thumbnail} vertical />
+                      <figcaption className="mt-3 font-ui text-sm font-semibold leading-snug text-plum sm:text-base">{v.title}</figcaption>
+                    </figure>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+          <div className="mt-8">
+            <ButtonLink href={siteConfig.youtube.channelUrl} external variant="cream">
+              {t.home.allVideos} →
+            </ButtonLink>
+          </div>
+        </Section>
+      )}
 
       {/* ───── Featured video ───── */}
       {featured && featuredVideo ? (

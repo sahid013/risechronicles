@@ -37,6 +37,8 @@ export const siteConfig = {
   },
 
   youtube: {
+    /** Used to read the channel's public video feed (no API key needed). */
+    channelId: 'UC1HA621nUZCThddrISJjfSA',
     channelUrl: 'https://www.youtube.com/@risechronicles-007',
     subscribeUrl: 'https://www.youtube.com/@risechronicles-007?sub_confirmation=1',
     shortsUrl: 'https://www.youtube.com/@risechronicles-007/shorts',

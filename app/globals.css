@@ -278,3 +278,13 @@ html:not(.js) .caption-word {
   }
   .caption-word { opacity: 1 !important; transform: none !important; }
 }
+
+/* Multi-line house text where every line keeps its own slant, so all lines line up on the left. */
+.house-text--lines {
+  transform: none;
+}
+.house-text--lines > * {
+  display: block;
+  transform: skewX(-9deg);
+  transform-origin: 0 100%;
+}

@@ -61,7 +61,12 @@
     "pollIntro": "আপনিই বেছে নিন। সবচেয়ে বেশি ভোট পাওয়া বইটি নিয়েই হবে পরের ভিডিও।",
     "lessonFrom": "{title} থেকে",
     "prevLesson": "আগের শিক্ষা",
-    "nextLesson": "পরের শিক্ষা"
+    "nextLesson": "পরের শিক্ষা",
+    "videosBadge": "চ্যানেল থেকে নতুন",
+    "videosTitle": "নতুন ভিডিও",
+    "shortsTitle": "নতুন শর্টস",
+    "latestVideo": "সর্বশেষ ভিডিও",
+    "allVideos": "ইউটিউবে সব ভিডিও দেখুন"
   },
   "shelves": {
     "label": "তাক",
